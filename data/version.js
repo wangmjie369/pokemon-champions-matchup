@@ -1,1 +1,1 @@
-window.CHAMPIONS_LOCAL_VERSION = "data-ef1c3db89c05c8b1";
+window.CHAMPIONS_LOCAL_VERSION = "data-e1ea9659d9b2f1e5";
